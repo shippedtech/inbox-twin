@@ -1,0 +1,20 @@
+node_modules/
+.env
+.env.local
+*.log
+
+# OAuth / runtime
+.gmail-token.json
+.cache/
+
+# Build
+dist/
+.tsbuildinfo
+.next/
+
+# Postgres dump backups (memory snapshots stay in examples/ committed)
+*.sql.gz
+
+# OS
+.DS_Store
+Thumbs.db

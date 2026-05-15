@@ -1,0 +1,39 @@
+{
+  "name": "inbox-twin",
+  "version": "0.0.1",
+  "description": "An AI that learns to type like you — overnight. Inspired by Anthropic's Dreaming.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "auth": "tsx scripts/auth-gmail.ts",
+    "bootstrap": "tsx scripts/bootstrap.ts",
+    "dream": "tsx src/dreaming/cycle.ts",
+    "review": "tsx src/drafts/review.ts",
+    "cron": "tsx src/dreaming/scheduler.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.95.1",
+    "drizzle-orm": "^0.36.0",
+    "googleapis": "^144.0.0",
+    "node-cron": "^3.0.3",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/pg": "^8.11.10",
+    "drizzle-kit": "^0.27.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "shipped — youtube.com/@shipped-tech",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shippedtech/inbox-twin.git"
+  }
+}
